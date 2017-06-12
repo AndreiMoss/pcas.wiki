@@ -8,7 +8,7 @@ System Administration Guide – PCAS Guide
 
 Project Manager: Cameron Hunt
 
-Team Members: Andrei Moss, Andrew Saporito, Austin Park, Marlena Hochmuth
+Team Members: Andrei Moss, Andrew Saporito, Austin Park, Marlena Hochmuth, Savannah Wheeler
 
 ORIGINAL PLAN DATE: 6/7/2017
 
